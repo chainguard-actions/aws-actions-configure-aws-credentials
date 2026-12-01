@@ -1,6 +1,16 @@
 {
   "owner": "aws-actions",
   "repo": "configure-aws-credentials",
-  "version": "",
-  "url": "https://github.com/aws-actions/configure-aws-credentials"
+  "version": "v6.3.2",
+  "commit_sha": "dc15517bef6b1d2dbba9c6871a971c61ecfbc08e",
+  "url": "https://github.com/aws-actions/configure-aws-credentials",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/aws-actions/configure-aws-credentials/v6.3.2/sha256-47dbd6a463a83d78cac96176e6a69f792bc084fc954d9ceb199d47d360c85a08.tar.gz",
+    "sha256": "47dbd6a463a83d78cac96176e6a69f792bc084fc954d9ceb199d47d360c85a08",
+    "size_bytes": 816682
+  }
 }
